@@ -26,6 +26,6 @@
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.2",
-    "puppeteer": "26.0.0"
+    "puppeteer": "26.1.0"
   }
 }
