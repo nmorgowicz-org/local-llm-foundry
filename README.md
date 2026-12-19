@@ -1,3 +1,10 @@
+** 
+Archiving for now - 12/2026. Over the last quarter, too many specialized runtime engines have emerged and are leading performance/capabilities, but may end up forking and morphing into new ones, as we saw with the original ninfer project and its offshoots (basalt, infernix, ninfer-all, strata, etc, and then on the mac side with kapitsa and splash with pieces of splash's engine being integrated into oMLX.
+
+This project may come back at a later date, but for now it's on hold.
+**
+
+
 # Local LLM Foundry
 
 Local LLM Foundry is the 2.0 home for llama.cpp and GGUF inference: one
